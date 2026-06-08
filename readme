@@ -1,0 +1,43 @@
+# Cadastro de Usuário com Eventos DOM
+
+## Descrição
+
+Projeto simples desenvolvido em JavaScript para praticar Eventos DOM, validação de formulários e manipulação dinâmica de elementos HTML.
+
+O usuário pode preencher um formulário com seus dados e adicioná-los a uma lista sem recarregar a página.
+
+## Funcionalidades
+
+* Cadastro de nome de usuário e senha.
+* Cadastro de telefone.
+* Cadastro de data de nascimento.
+* Cadastro de e-mail.
+* Validação dos campos do formulário.
+* Adição dinâmica de usuários à lista.
+* Limpeza completa da lista cadastrada.
+
+## Tecnologias Utilizadas
+
+* HTML5
+* CSS3
+* JavaScript
+
+## Conceitos Aplicados
+
+* addEventListener()
+* preventDefault()
+* createElement()
+* appendChild()
+* innerHTML
+* Eventos DOM
+* Validação de formulário
+
+## Como Executar
+
+1. Baixe ou clone o projeto.
+2. Abra o arquivo `index.html` em seu navegador.
+3. Preencha o formulário e envie os dados.
+
+## Autor
+
+Desenvolvido  por Dinea Reis para fins de estudo e prática de JavaScript.
